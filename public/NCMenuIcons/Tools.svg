@@ -1,0 +1,7 @@
+<svg id="svg2" viewBox="4 4 40 40" xmlns="http://www.w3.org/2000/svg" width="72px" height="72px" xmlns:bx="https://boxy-svg.com">
+  <rect x="8" y="29" width="32" height="10" style="fill: rgb(216, 216, 216); stroke: rgb(0, 0, 0); fill-opacity: 0;"></rect>
+  <path style="fill: rgb(216, 216, 216); stroke: rgb(0, 0, 0); fill-opacity: 0;" d="M 11 22 H 37 A 3 3 0 0 1 40 25 V 29 A 0 0 0 0 1 40 29 H 8 A 0 0 0 0 1 8 29 V 25 A 3 3 0 0 1 11 22 Z" bx:shape="rect 8 22 32 7 0 3 3 0 3 3 0 0 0 0 0 0 2@243a9944"></path>
+  <path style="fill: rgb(216, 216, 216); stroke: rgb(0, 0, 0); fill-opacity: 0;" d="M 19 16 H 29 A 1 1 0 0 1 30 17 V 22 A 0 0 0 0 1 30 22 H 18 A 0 0 0 0 1 18 22 V 17 A 1 1 0 0 1 19 16 Z" bx:shape="rect 18 16 12 6 0 1 1 0 1 1 0 0 0 0 0 0 2@88b3c731"></path>
+  <rect x="18" y="28" width="0.2" height="2" style="fill: rgb(216, 216, 216); stroke: rgb(0, 0, 0);"></rect>
+  <path style="fill: rgb(216, 216, 216); stroke: rgb(0, 0, 0);" d="M 30 28 H 30.155 L 30.155 28 V 30 L 30.155 30 H 30 L 30 30 V 28 L 30 28 Z" bx:shape="rect 30 28 0.155 2 1 0 0 2@6a5edc75"></path>
+</svg>
